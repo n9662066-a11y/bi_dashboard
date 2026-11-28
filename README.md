@@ -3,7 +3,7 @@
 لوحة مؤشرات أداء تنفيذية (BI Dashboard) تفاعلية لتحليل المبيعات والأرباح والكميات عبر المناطق والفئات والمنتجات باستخدام Python وStreamlit وPlotly.
 
 ## Live Demo
--	Live URL: *(سيتم إضافته بعد النشر على Streamlit Community Cloud)*
+-	Live URL: https://bidashboard-9rfzjitmhieu4yqdr3haaj.streamlit.app
 
 ## Key Features
 - Sidebar filters for **Region**, **Category**, and **Product** with empty-state handling.
